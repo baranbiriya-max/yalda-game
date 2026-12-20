@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شبی طولانی در موزه یلدا</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Vazirmatn:wght@300;400;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Vazirmatn',Tahoma,sans-serif;background:radial-gradient(circle at 18% 8%,#5a0a18 0%,#38040d 42%,#200108 100%);color:#f5d67b;line-height:1.9;min-height:100vh}
+button{font-family:inherit;cursor:pointer}
+.btn{background:linear-gradient(180deg,#e6c65c,#b8860b);color:#2b0208;border:1px solid #ffe9a8;border-radius:999px;padding:11px 22px;font-weight:900;margin:5px;box-shadow:0 5px 16px rgba(0,0,0,.45)}
+.btn:hover{filter:brightness(1.12)}
+.gold-title{font-family:'Amiri',serif;color:#e8c766;text-shadow:0 2px 8px #000}
+#ticket{position:fixed;inset:0;background:rgba(24,0,5,.97);z-index:80;display:flex;align-items:center;justify-content:center;padding:18px}
+.ticket-box{background:linear-gradient(160deg,#4a0813,#2b0208);color:#f5d67b;border:3px double #d4af37;border-radius:26px;padding:28px;max-width:520px;width:100%;text-align:center;box-shadow:0 24px 70px #000}
+.ticket-box h2{font-family:'Amiri',serif;font-size:30px;color:#e8c766;margin:8px 0}
+.ticket-box input{width:100%;padding:14px;border-radius:14px;border:2px solid #d4af37;background:#200108;color:#ffe9a8;font-size:17px;text-align:center;font-family:inherit}
+.ticket-box input::placeholder{color:#a8833a}
+.teachers{font-family:'Amiri',serif;font-size:22px;color:#e8c766;font-weight:700;line-height:1.8}
+header{text-align:center;padding:46px 18px 20px;background:radial-gradient(ellipse at center,rgba(122,18,32,.55),transparent 70%)}
+h1{font-family:'Amiri',serif;font-size:clamp(38px,8vw,62px);color:#e8c766;margin:6px;text-shadow:0 3px 12px #000;line-height:1.4}
+.bigline{font-family:'Amiri',serif;font-size:clamp(24px,5vw,36px);color:#ffd76e;font-weight:700}
+section{max-width:1020px;margin:22px auto;background:linear-gradient(165deg,#3d0610,#2b0208);color:#f3e2b3;border:2px solid #8a6d1f;border-radius:26px;padding:26px;margin-left:14px;margin-right:14px;box-shadow:0 16px 40px rgba(0,0,0,.65)}
+@media(min-width:1060px){section{margin-left:auto;margin-right:auto}}
+h2{font-family:'Amiri',serif;font-size:32px;color:#e8c766;border-bottom:2px dotted #b8860b;padding-bottom:10px;margin-top:4px}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}
+.card{background:#200108;border:1px solid #8a6d1f;border-radius:18px;padding:16px;color:#efe0b0}
+.card b{color:#ffd76e;font-size:19px;font-family:'Amiri',serif}
+
+.sofreh-wrap{background:#1c0106;border:2px solid #8a6d1f;border-radius:22px;padding:12px}
+.sofreh{position:relative;height:480px;border-radius:16px;border:6px solid #6d3a08;outline:3px solid #d4af37;overflow:hidden;background-color:#3d0610;background-image:linear-gradient(rgba(32,1,8,.28),rgba(32,1,8,.28)),url('https://commons.wikimedia.org/wiki/Special:FilePath/Sofre%20HaftSin.jpg?width=1400');background-size:cover;background-position:center;touch-action:none}
+.sofreh-item{position:absolute;width:92px;padding:8px 4px 6px;text-align:center;background:rgba(43,2,8,.88);color:#ffe9a8;border:2px solid #d4af37;border-radius:16px;box-shadow:0 8px 18px rgba(0,0,0,.65);cursor:grab;user-select:none;-webkit-user-select:none;touch-action:none;z-index:2}
+.sofreh-item:active{cursor:grabbing}
+.sofreh-item span.emoji{font-size:42px;display:block;line-height:1.15;pointer-events:none}
+.sofreh-item span.label{font-size:13px;font-weight:700;pointer-events:none;display:block}
+.sofreh-item .remove{position:absolute;top:-10px;right:-10px;width:26px;height:26px;border-radius:50%;border:2px solid #ffe9a8;background:#7a1220;color:#ffe9a8;font-weight:900;line-height:1;padding:0;z-index:5}
+.tray{display:flex;flex-wrap:wrap;gap:8px;margin:13px 0}
+.tray button{background:#200108;color:#ffd76e;border:2px solid #b8860b;border-radius:999px;padding:10px 15px;font-weight:700}
+.tray button:hover{background:#5a0a18}
+.fal-box{text-align:center;background:#200108;border:2px solid #8a6d1f;color:#ffe9a8;border-radius:20px;padding:24px}
+#falText{font-size:24px;white-space:pre-line;font-family:'Amiri',serif;color:#ffd76e;line-height:1.9}
+#falMeaning{color:#e8c766}
+details{margin-top:14px;background:#200108;border:1px solid #8a6d1f;border-radius:14px;padding:12px;color:#efe0b0}
+details p{border-bottom:1px dashed #6d5516;padding:8px 0}
+summary{cursor:pointer;font-weight:900;color:#ffd76e}
+.postcard{background:linear-gradient(150deg,#5a0a18,#2b0208);border:4px double #d4af37;border-radius:20px;padding:28px;text-align:center;color:#ffe9a8}
+.postcard .to{font-family:'Amiri',serif;font-size:28px;color:#ffd76e}
+label{display:block;margin:12px 0 5px;font-weight:900;color:#ffd76e}
+input[type=text],textarea{width:100%;padding:12px;border-radius:12px;border:2px solid #b8860b;background:#200108;color:#ffe9a8;font-family:inherit}
+#hafezCard{position:fixed;bottom:13px;left:13px;z-index:60;width:228px;background:linear-gradient(160deg,#4a0813,#200108);color:#ffe9a8;border:2px solid #d4af37;border-radius:20px;padding:12px;box-shadow:0 14px 34px #000}
+#hafezFace{font-size:56px;text-align:center;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-9px) rotate(3deg)}}
+#hafezMsg{background:#200108;border:1px solid #8a6d1f;border-radius:12px;padding:9px;font-size:14px;text-align:center;min-height:58px;color:#f5d67b}
+#hafezCard button{background:#b8860b;color:#200108;border:0;border-radius:999px;padding:7px 13px;font-weight:900}
+#musicBtn{position:fixed;top:13px;left:13px;z-index:70;background:linear-gradient(180deg,#e6c65c,#b8860b);color:#2b0208;border:1px solid #ffe9a8;border-radius:999px;padding:10px 16px;font-weight:900;box-shadow:0 6px 16px #000}
+footer{text-align:center;padding:28px 16px 90px;color:#e8c766;font-family:'Amiri',serif;font-size:20px}
+.note{font-size:13px;color:#c9a752}
+</style>
+</head>
+<body>
+
+<div id="ticket"><div class="ticket-box">
+<div style="font-size:48px">🎫🍉</div>
+<h2>بلیت ورود به موزه: اسمِ شب (نام شما)</h2>
+<p>یه اسم یلدایی انتخاب کن تا بتونی وارد موزه بشی!</p>
+<input id="visitorName" type="text" placeholder="مثلاً: ستارهٔ یلدا">
+<br><button class="btn" id="enterBtn">وارد موزه شو ✨</button>
+<div class="teachers">آموزگاران، خانم اکرامی و خانم بیریایی<br>مدرسه پارسایان البرز</div>
+</div></div>
+
+<audio id="bgMusic" loop preload="auto">
+<source src="music.mp3" type="audio/mpeg">
+<source src="https://commons.wikimedia.org/wiki/Special:FilePath/Payvar-Dehlavi-Concertino%20for%20Santur.ogg" type="audio/ogg">
+</audio>
+<button id="musicBtn">🎵 موسیقی سنتی: روشن</button>
+
+<header>
+<div style="font-size:54px">🍉 انار 🕯️ 🌙</div>
+<h1>شبی طولانی در موزه یلدا</h1>
+<div class="bigline">«آخ تو شب یلدای منی!»</div>
+<div class="teachers">آموزگاران، خانم اکرامی و خانم بیریایی<br>مدرسه پارسایان البرز</div>
+<p id="welcome"></p>
+</header>
+
+<section><h2>📜 تاریخچهٔ شب یلدا</h2>
+<div class="timeline">
+<div class="card"><b>🌙 زایش خورشید</b><p>یلدا یعنی تولد و زایش؛ درازترین شب سال که بعد از آن روزها بلندتر می‌شوند.</p></div>
+<div class="card"><b>🔥 آتش و نور</b><p>ایرانیان قدیم در شب تاریک زمستان آتش روشن می‌کردند تا نور بر تاریکی پیروز شود.</p></div>
+<div class="card"><b>🍉 خوراکی‌های یلدایی</b><p>انار و هندوانه نماد خورشیدند و آجیل و باسلوق شیرینی دورهمی شب یلداست.</p></div>
+<div class="card"><b>📖 حافظ‌خوانی</b><p>خواندن غزل‌های حافظ و فال گرفتن با دیوان او از زیباترین رسم‌های یلداست.</p></div>
+</div></section>
+
+<section><h2>🍎 سفرهٔ یلدایی را خودت بچین!</h2>
+<p>اول روی یک خوراکی بزن تا روی <b>سفرهٔ واقعی</b> گذاشته شود؛ بعد آن را با انگشت بگیر و بکش و هرجا خواستی رها کن. برای برداشتن، روی علامت × بزن.</p>
+<div class="tray" id="tray"></div>
+<div class="sofreh-wrap">
+<div class="sofreh" id="sofreh"></div>
+</div>
+<p>تعداد آیتم‌های روی سفره: <b id="count">۰</b></p>
+<button class="btn" onclick="clearSofreh()">خالی‌کردن سفره</button>
+<button class="btn" onclick="autoSofreh()">چیدن کامل سفرهٔ قدیمی</button>
+<button class="btn" onclick="document.getElementById('sofrehPhoto').click()">📷 عکس سفرهٔ واقعی خودمان</button>
+<input type="file" id="sofrehPhoto" accept="image/*" style="display:none">
+<p class="note">اگر عکس سفرهٔ واقعی کلاس یا خانه‌تان را داری، با دکمهٔ بالا انتخابش کن تا پس‌زمینهٔ سفره شود و آیتم‌ها را روی عکس خودتان بچینی.</p>
+</section>
+
+<section><h2>🔮 فال یلدایی حافظ</h2>
+<div class="fal-box"><div style="font-size:46px">📖✨</div>
+<p id="falText">یک نیت خوب در دلت بکن و دکمهٔ فال بگیر را بزن...</p><p id="falMeaning"></p>
+<button class="btn" onclick="getFal()">فال بگیر 🌙</button></div>
+<details><summary>دیدن هر ۴۰ بیت امیدبخش</summary><div id="allFals"></div></details>
+</section>
+
+<section><h2>💌 کارت‌پستال یلدایی بساز و بفرست</h2>
+<label>کارت برای چه کسی است؟</label><input id="toName" type="text" placeholder="نام گیرنده">
+<label>نام تو (فرستنده)</label><input id="fromName" type="text">
+<label>متن کارت</label><textarea id="msg" rows="3">یلدایت مبارک! آخ تو شب یلدای منی!</textarea><br>
+<div class="postcard"><div style="font-size:36px">🍉🕯️🍎</div>
+<div class="to" id="pvTo">برای دوست عزیزم</div><p id="pvMsg"></p><p id="pvFrom"></p>
+<small>شبی طولانی در موزه یلدا • آموزگاران، خانم اکرامی و خانم بیریایی • مدرسه پارسایان البرز</small></div>
+<button class="btn" onclick="downloadPostcard()">⬇ دریافت مستقیم عکس کارت‌پستال</button>
+<button class="btn" onclick="sharePostcard()">📤 ارسال مستقیم / اشتراک</button>
+<p class="note">اگر اشتراک کار نکرد، اول دریافت مستقیم را بزن؛ عکس دانلود می‌شود و همان را در ایتا می‌فرستی.</p>
+<canvas id="canvas" width="1200" height="750" style="display:none"></canvas>
+</section>
+
+<div id="hafezCard"><div id="hafezFace">🧔‍♂️📖</div>
+<div id="hafezMsg">سلام فرزندم! من حافظم؛ فالت را بگیر و سفره‌ات را بچین.</div>
+<div style="text-align:center;margin-top:8px"><button onclick="hafezTalk()">حرف‌های حافظ</button> <button onclick="this.closest('#hafezCard').remove()">بستن</button></div></div>
+
+<footer>🌙 شبی طولانی در موزه یلدا 🌙<br>آموزگاران، خانم اکرامی و خانم بیریایی<br>مدرسه پارسایان البرز<br>یلدا مبارک!</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const fals=[
+["نفس باد صبا مشک‌فشان خواهد شد / عالم پیر دگرباره جوان خواهد شد","نسیم صبح بوی خوش می‌آورد و دنیا دوباره تازه و شاد می‌شود."],
+["ارغوان جام عقیقی به سمن خواهد داد / چشم نرگس به شقایق نگران خواهد شد","بهار می‌آید و گل‌ها تازه می‌شوند و به هم نگاه می‌کنند."],
+["ز کوی یار می‌آید نسیم باد نوروزی / از این باد ار مدد خواهی چراغ دل برافروزی","نسیم نوروز می‌آید؛ اگر از آن کمک بگیری چراغ دلت روشن می‌شود."],
+["نوبهار است در آن کوش که خوش‌دل باشی / که بسی گل بدمد باز و تو در گل باشی","حالا بهار است؛ تلاش کن شاد باشی چون گل‌های زیادی باز می‌شوند."],
+["سحر چون خسرو خاور علم بر کوهساران زد / به دست مرحمت یارم در امیدواری زد","صبح خورشید بالا آمد و به کمک دوست درِ امید باز شد."],
+["دوش وقت سحر از غصه نجاتم دادند / وندر آن ظلمت شب آب حیاتم دادند","سحر غصه تمام شد و در تاریکی شب زندگی تازه رسید."],
+["مژده ای دل که مسیحا نفسی می‌آید / که ز انفاس خوشش بوی کسی می‌آید","مژده ای دل! نفس خوب و شفابخشی می‌آید که بوی دوست آشنا می‌دهد."],
+["از غم هجر مکن ناله و فریاد که دوش / زده‌ام فالی و فریادرسی می‌آید","ناله نکن؛ فال گرفتم و کمکی می‌رسد."],
+["یوسف گم‌گشته بازآید به کنعان غم مخور / کلبهٔ احزان شود روزی گلستان غم مخور","گمشده برمی‌گردد و خانهٔ غم روزی گلستان می‌شود."],
+["ای دل غمدیده حالت به شود دل بد مکن / وین سر شوریده باز آید به سامان غم مخور","حالت خوب می‌شود و کارها روبه‌راه می‌شوند."],
+["دور گردون گر دو روزی بر مراد ما نرفت / دائما یکسان نباشد حال دوران غم مخور","روزگار همیشه یک جور نمی‌ماند؛ روزهای خوب می‌آیند."],
+["هان مشو نومید چون واقف نه‌ای از سر غیب / باشد اندر پرده بازی‌های پنهان غم مخور","ناامید نشو؛ پشت پرده شاید خبرهای خوبی پنهان باشد."],
+["گر بهار عمر باشد باز بر تخت چمن / چتر گل در سر کشی ای مرغ خوشخوان غم مخور","بهار زندگی دوباره می‌آید و شاد می‌شوی."],
+["ای دل ار سیل فنا بنیاد هستی برکند / چون تو را نوح است کشتیبان ز طوفان غم مخور","در سختی‌ها خدا مثل ناخدای کشتی نوح نگهت می‌دارد."],
+["در بیابان گر به شوق کعبه خواهی زد قدم / سرزنش‌ها گر کند خار مغیلان غم مخور","برای کار خوب قدم بردار و از سختی‌ها نترس."],
+["گر چه منزل بس خطرناک است و مقصد بس بعید / هیچ راهی نیست کان را نیست پایانی غم مخور","راه سخت است ولی هر راهی پایانی دارد و به مقصد می‌رسی."],
+["حال ما در فرقت جانان و ابرام رقیب / جمله می‌داند خدای حال‌گردان غم مخور","خدا از حال ما خبر دارد."],
+["حافظا در کنج فقر و خلوت شب‌های تار / تا بود وردت دعا و درس قرآن غم مخور","تا با دعا و قرآن دلت آرام است غم مخور."],
+["بر سر آنم که گر ز دست برآید / دست به کاری زنم که غصه سر آید","اگر بتوانم کاری می‌کنم که غصه برود."],
+["ای بی‌خبر بکوش که صاحب‌خبر شوی / تا راهرو نباشی کی راهبر شوی","تلاش کن یاد بگیری؛ اول باید بروی تا راهنما شوی."],
+["حافظ از باد خزان در چمن دهر مرنج / فکر معقول بفرما گل بی‌خار کجاست","از سختی روزگار ناراحت نشو؛ گل بدون خار نیست، قوی باش."],
+["ستاره‌ای بدرخشید و ماه مجلس شد / دل رمیدهٔ ما را انیس و مونس شد","یک اتفاق خوب دل ترسیدهٔ ما را آرام کرد."],
+["همای اوج سعادت به دام ما افتد / اگر تو را گذری بر مقام ما افتد","اگر دوست به دیدن ما بیاید خوش‌یمنی می‌آید."],
+["هرگز نمیرد آن که دلش زنده شد به عشق / ثبت است بر جریدهٔ عالم دوام ما","کسی که دلش با مهربانی زنده است فراموش نمی‌شود."],
+["غزل گفتی و در سفتی بیا و خوش بخوان حافظ / که بر نظم تو افشاند فلک عقد ثریّا را","شعر خوبی گفتی؛ بیا و خوشحال بخوان."],
+["درخت دوستی بنشان که کام دل به بار آرد / نهال دشمنی برکن که رنج بی‌شمار آرد","درخت دوستی بکار تا شاد شوی؛ دشمنی نکن."],
+["آسایش دو گیتی تفسیر این دو حرف است / با دوستان مروّت با دشمنان مدارا","با دوستان مهربان باش و با دیگران با مدارا رفتار کن."],
+["چو بشنوی سخن اهل دل مگو که خطاست / سخن‌شناس نه‌ای جان من خطا اینجاست","حرف خوب را گوش بده و زود رد نکن."],
+["منم که شهرهٔ شهرم به عشق ورزیدن / منم که دیده نیالودم به بد دیدن","من به مهربانی معروفم و چشمم را به بدی ندیده‌ام."],
+["وفا کنیم و ملامت کشیم و خوش باشیم / که در طریقت ما کله‌تنگی نیست","وفادار و خوش باش؛ تنگ‌نظری نکن."],
+["گرت هواست که معشوق نگسلد پیوند / نگاه دار سر رشتهٔ محبت را","رشتهٔ مهربانی و دوستی را نگه دار تا قطع نشود."],
+["خلوت گزیده را به تماشا چه حاجت است / چون کوی دوست هست به صحرا چه حاجت است","وقتی کوی دوست را داری قدر جایت را بدان."],
+["نگار من که به مکتب نرفت و خط ننوشت / به غمزه مسئله‌آموز صد مدرس شد","دوستم درس نخوانده ولی با یک نگاه درس‌های زیادی به من یاد داد."],
+["ای صبا نکهتی از خاک ره یار بیار / ببر اندوه دل و مژدهٔ دلدار بیار","ای نسیم بوی دوست را بیار، غم دل را ببر و خبر خوش بیار."],
+["سینه مالامال درد است ای دریغا مرهمی / دل ز تنهایی بسوزد ای خوشا هم‌مرهمی","خوش به حال کسی که در تنهایی همراه و مرهم دارد."],
+["چو گل گر خرده‌ای داری خدا را صرف عشرت کن / که قارون را غلط‌ها داد سودای زراندوزی","اگر چیزی داری برای شادی و خوبی خرج کن، فقط جمع نکن."],
+["غلام همّت آنم که زیر چرخ کبود / ز هر چه رنگ تعلّق پذیرد آزاد است","دوستدار کسی هستم که از اسارت چیزهای بی‌ارزش آزاد است."],
+["هر آن که جانب اهل خدا نگه دارد / خداش در همه حال از بلا نگه دارد","هر کس به خوبی‌ها احترام بگذارد خدا نگهش می‌دارد."],
+["دلا معاش چنان کن که گر بلغزد پای / فرشته‌ات به دو دست دعا نگه دارد","زندگی‌ات را خوب بگذران تا اگر لغزش کردی دعا نگهت دارد."],
+["از هر کرانه تیر دعا کرده‌ام روان / باشد که از میانه یکی کارگر شود","از هر طرف دعا کرده‌ام؛ امید است یکی از دعاها اثر کند."]
+];
+let lastFal=-1;
+function getFal(){let i;do{i=Math.floor(Math.random()*fals.length)}while(i===lastFal);lastFal=i;$('falText').innerText=fals[i][0];$('falMeaning').innerText="معنی ساده: "+fals[i][1];}
+$('allFals').innerHTML=fals.map((f,n)=>"<p>"+(n+1)+". "+f[0]+"<br><small>"+f[1]+"</small></p>").join("");
+
+const items=[["📕","دیوان حافظ"],["📗","شاهنامه"],["🍎","انار"],["🍉","هندوانه"],["🍊","خرمالو"],["🥜","آجیل"],["🍬","باسلوق"],["🌾","گندم و شاهدانه"],["🪞","آینه"],["🕯️","شمع"],["🍇","انگور"],["🌰","شاه‌بلوط"]];
+const spots=[[4,5],[16,4],[28,5],[40,4],[52,5],[63,4],[75,5],[85,5],[10,38],[24,38],[38,38],[52,38],[66,38],[80,38],[16,68],[30,68],[44,68],[58,68],[72,68],[84,68]];
+let spotIndex=0,zTop=10;
+items.forEach(it=>{let b=document.createElement('button');b.textContent=it[0]+" "+it[1];b.onclick=()=>addItem(it);$('tray').appendChild(b);});
+function updateCount(){$('count').innerText=$('sofreh').querySelectorAll('.sofreh-item').length.toLocaleString('fa-IR')}
+function clamp(v,min,max){return Math.max(min,Math.min(max,v))}
+function addItem(it,spot){
+  const board=$('sofreh');
+  const d=document.createElement('div');d.className='sofreh-item';
+  let s=spot||spots[spotIndex%spots.length];spotIndex++;
+  d.style.left=s[0]+'%';d.style.top=s[1]+'%';d.style.zIndex=++zTop;
+  d.innerHTML='<button type="button" class="remove" title="برداشتن">×</button><span class="emoji">'+it[0]+'</span><span class="label">'+it[1]+'</span>';
+  d.querySelector('.remove').addEventListener('pointerdown',e=>{e.stopPropagation();});
+  d.querySelector('.remove').addEventListener('click',e=>{e.stopPropagation();d.remove();updateCount();});
+  let dragging=false,startX=0,startY=0,origL=0,origT=0;
+  d.addEventListener('pointerdown',e=>{
+    if(e.target.classList.contains('remove'))return;
+    dragging=true;d.setPointerCapture(e.pointerId);d.style.zIndex=++zTop;
+    const r=d.getBoundingClientRect();startX=e.clientX;startY=e.clientY;origL=r.left;d.style.width=r.width+'px';
+    e.preventDefault();
+  });
+  d.addEventListener('pointermove',e=>{
+    if(!dragging)return;
+    const br=board.getBoundingClientRect(),r=d.getBoundingClientRect();
+    let nx=r.left-br.left+(e.clientX-startX),ny=r.top-br.top+(e.clientY-startY);
+    // محاسبه بر اساس موقعیت فعلی المنت نسبت به بُرد
+    const curL=parseFloat(d.style.left)||0,curT=parseFloat(d.style.top)||0;
+    const curPxL=(br.width*curL/100),curPxT=(br.height*curT/100);
+    let newPxL=clamp(curPxL+(e.clientX-startX),0,br.width-r.width);
+    let newPxT=clamp(curPxT+(e.clientY-startY),0,br.height-r.height);
+    d.style.left=(newPxL/br.width*100)+'%';d.style.top=(newPxT/br.height*100)+'%';
+    startX=e.clientX;startY=e.clientY;
+  });
+  const end=()=>{dragging=false};
+  d.addEventListener('pointerup',end);d.addEventListener('pointercancel',end);
+  board.appendChild(d);updateCount();
+}
+function clearSofreh(){$('sofreh').innerHTML="";spotIndex=0;updateCount()}
+function autoSofreh(){clearSofreh();items.forEach((it,i)=>addItem(it,spots[i]))}
+$('sofrehPhoto').onchange=e=>{let f=e.target.files[0];if(f){let url=URL.createObjectURL(f);$('sofreh').style.backgroundImage="linear-gradient(rgba(32,1,8,.18),rgba(32,1,8,.18)),url('"+url+"')";$('sofreh').style.backgroundSize="cover";$('sofreh').style.backgroundPosition="center";}};
+autoSofreh();
+
+const bgMusic=$('bgMusic');let musicOn=true;
+function startMusic(){bgMusic.play().catch(()=>{});$('musicBtn').innerText="🎵 موسیقی سنتی: روشن";}
+$('musicBtn').onclick=()=>{musicOn=!musicOn;if(musicOn){startMusic()}else{bgMusic.pause();$('musicBtn').innerText="🔇 موسیقی: خاموش"}};
+
+const hafezMsgs=["سلام فرزندم! فالت را بگیر و سفره‌ات را بچین.","انار بخور، دلت سرخ و زندگی‌ات روشن باد!","یلدا شب امید است؛ فردا روزها روشن‌تر می‌شوند.","کلبهٔ احزان شود روزی گلستان غم مخور.","کارت‌پستالت را برای یک دوست خوب بفرست!"];
+let hm=0;function hafezTalk(){hm=(hm+1)%hafezMsgs.length;$('hafezMsg').innerText=hafezMsgs[hm]}
+setInterval(hafezTalk,7000);
+
+$('enterBtn').onclick=()=>{let name=$('visitorName').value.trim()||"مهمان یلدا";$('ticket').style.display='none';$('welcome').innerText="خوش آمدی "+name+" جان! بلیتت با نام «"+name+"» ثبت شد.";$('fromName').value=name;updatePreview();startMusic();location.hash='sofreh';};
+function updatePreview(){$('pvTo').innerText="برای "+($('toName').value||"دوست عزیزم");$('pvMsg').innerText=$('msg').value;$('pvFrom').innerText="با مهر، "+($('fromName').value||"یک دوست یلدایی");}
+['toName','fromName','msg'].forEach(id=>$(id).addEventListener('input',updatePreview));
+updatePreview();
+
+function wrap(x,text,px,y,max,lh){let w=text.split(' '),line='',yy=y;for(let a of w){let t=line?line+' '+a:a;if(x.measureText(t).width>max&&line){x.fillText(line,px,yy);line=a;yy+=lh}else line=t}x.fillText(line,px,yy);return yy+lh}
+function makeCanvas(){let c=$('canvas'),x=c.getContext('2d');let g=x.createLinearGradient(0,0,1200,750);g.addColorStop(0,'#5a0a18');g.addColorStop(1,'#200108');x.fillStyle=g;x.fillRect(0,0,1200,750);x.strokeStyle='#d4af37';x.lineWidth=10;x.strokeRect(35,35,1130,680);x.fillStyle='#ffd76e';x.textAlign='center';x.font='80px Tahoma';x.fillText('🍉 🕯️ 🍎',600,150);x.font='bold 58px Tahoma';x.fillStyle='#ffe9a8';x.fillText('برای '+($('toName').value||'دوست عزیزم'),600,260);x.font='42px Tahoma';x.fillStyle='#ffd76e';let yy=wrap(x,$('msg').value,600,350,900,60);x.font='38px Tahoma';x.fillStyle='#ffe9a8';x.fillText('با مهر، '+($('fromName').value||'یک دوست یلدایی'),600,yy+40);x.font='30px Tahoma';x.fillStyle='#e8c766';x.fillText('شبی طولانی در موزه یلدا • آموزگاران، خانم اکرامی و خانم بیریایی',600,655);x.fillText('مدرسه پارسایان البرز • یلدا مبارک!',600,700);return c}
+function downloadPostcard(){let a=document.createElement('a');a.download='kart-postal-yalda.png';a.href=makeCanvas().toDataURL('image/png');a.click()}
+function sharePostcard(){makeCanvas().toBlob(async blob=>{let file=new File([blob],'kart-postal-yalda.png',{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:'کارت‌پستال یلدا',text:'یلدا مبارک! آخ تو شب یلدای منی!'});return}catch(e){}}downloadPostcard();setTimeout(()=>alert('عکس کارت‌پستال دانلود شد؛ حالا در ایتا ارسالش کن.'),400);},'image/png')}
+document.querySelectorAll('section')[1].id='sofreh';
+</script>
+</body></html>
